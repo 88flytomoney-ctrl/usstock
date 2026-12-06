@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05 03:12:41",
-  "generatedDate": "2026-12-05",
+  "generatedAt": "2026-12-06 02:51:45",
+  "generatedDate": "2026-12-06",
   "stockCount": 10,
   "stocks": [
     {
@@ -15,8 +15,8 @@
           "open": 140.05,
           "high": 141.18,
           "low": 136.51,
-          "volume": 329340828,
-          "volumeM": 329.34
+          "volume": 345830899,
+          "volumeM": 345.83
         },
         {
           "date": "2026-12-03",
@@ -62,7 +62,7 @@
       "fiveDayPct": -9.01,
       "high5": 159.98,
       "low5": 136.51,
-      "avgVolume": 262694374.6,
+      "avgVolume": 265992388.8,
       "volTrend": "↑",
       "analysis": {
         "signal": "sell",
@@ -71,7 +71,7 @@
         "volumeSignal": "stable",
         "support": 139.24,
         "resistance": 156.78,
-        "generatedAt": "2026-12-05 03:12"
+        "generatedAt": "2026-12-06 02:51"
       }
     },
     {
@@ -86,8 +86,8 @@
           "open": 719.5,
           "high": 743.43,
           "low": 705.61,
-          "volume": 35419935,
-          "volumeM": 35.42
+          "volume": 36435986,
+          "volumeM": 36.44
         },
         {
           "date": "2026-12-03",
@@ -133,7 +133,7 @@
       "fiveDayPct": 5.3,
       "high5": 774.8,
       "low5": 669.84,
-      "avgVolume": 36416139.0,
+      "avgVolume": 36619349.2,
       "volTrend": "↑",
       "analysis": {
         "signal": "hold",
@@ -142,7 +142,7 @@
         "volumeSignal": "stable",
         "support": 683.24,
         "resistance": 759.3,
-        "generatedAt": "2026-12-05 03:12"
+        "generatedAt": "2026-12-06 02:51"
       }
     },
     {
@@ -157,8 +157,8 @@
           "open": 120.52,
           "high": 128.27,
           "low": 111.52,
-          "volume": 180346656,
-          "volumeM": 180.35
+          "volume": 189537306,
+          "volumeM": 189.54
         },
         {
           "date": "2026-12-03",
@@ -204,7 +204,7 @@
       "fiveDayPct": 18.37,
       "high5": 128.27,
       "low5": 95.66,
-      "avgVolume": 209486353.2,
+      "avgVolume": 211324483.2,
       "volTrend": "↑",
       "analysis": {
         "signal": "buy",
@@ -213,7 +213,7 @@
         "volumeSignal": "volume surge",
         "support": 97.57,
         "resistance": 125.7,
-        "generatedAt": "2026-12-05 03:12"
+        "generatedAt": "2026-12-06 02:51"
       }
     },
     {
@@ -228,8 +228,8 @@
           "open": 96.675,
           "high": 106.4761,
           "low": 96.43,
-          "volume": 152324966,
-          "volumeM": 152.32
+          "volume": 155570832,
+          "volumeM": 155.57
         },
         {
           "date": "2026-12-03",
@@ -275,7 +275,7 @@
       "fiveDayPct": 14.06,
       "high5": 106.4761,
       "low5": 85.26,
-      "avgVolume": 141232817.8,
+      "avgVolume": 141881991.0,
       "volTrend": "↑",
       "analysis": {
         "signal": "hold",
@@ -284,7 +284,7 @@
         "volumeSignal": "stable",
         "support": 86.97,
         "resistance": 104.35,
-        "generatedAt": "2026-12-05 03:12"
+        "generatedAt": "2026-12-06 02:51"
       }
     },
     {
@@ -299,8 +299,8 @@
           "open": 465.19,
           "high": 466.0,
           "low": 441.35,
-          "volume": 34359504,
-          "volumeM": 34.36
+          "volume": 34688852,
+          "volumeM": 34.69
         },
         {
           "date": "2026-12-03",
@@ -346,7 +346,7 @@
       "fiveDayPct": 5.46,
       "high5": 492.77,
       "low5": 426.47,
-      "avgVolume": 28792161.6,
+      "avgVolume": 28858031.2,
       "volTrend": "↓",
       "analysis": {
         "signal": "hold",
@@ -355,7 +355,7 @@
         "volumeSignal": "stable",
         "support": 435.0,
         "resistance": 482.91,
-        "generatedAt": "2026-12-05 03:12"
+        "generatedAt": "2026-12-06 02:51"
       }
     },
     {
@@ -426,7 +426,7 @@
         "volumeSignal": "volume surge",
         "support": 455.05,
         "resistance": 485.98,
-        "generatedAt": "2026-12-05 03:12"
+        "generatedAt": "2026-12-06 02:51"
       }
     },
     {
@@ -497,7 +497,7 @@
         "volumeSignal": "volume surge",
         "support": 350.59,
         "resistance": 352.25,
-        "generatedAt": "2026-12-05 03:12"
+        "generatedAt": "2026-12-06 02:51"
       }
     },
     {
@@ -512,8 +512,8 @@
           "open": 420.305,
           "high": 424.57,
           "low": 408.35,
-          "volume": 30320254,
-          "volumeM": 30.32
+          "volume": 31365757,
+          "volumeM": 31.37
         },
         {
           "date": "2026-12-03",
@@ -559,7 +559,7 @@
       "fiveDayPct": -0.74,
       "high5": 430.5,
       "low5": 404.11,
-      "avgVolume": 32611858.0,
+      "avgVolume": 32820958.6,
       "volTrend": "↑",
       "analysis": {
         "signal": "hold",
@@ -568,7 +568,7 @@
         "volumeSignal": "volume surge",
         "support": 412.19,
         "resistance": 421.89,
-        "generatedAt": "2026-12-05 03:12"
+        "generatedAt": "2026-12-06 02:51"
       }
     },
     {
@@ -583,8 +583,8 @@
           "open": 255.93,
           "high": 259.43,
           "low": 252.33,
-          "volume": 36923667,
-          "volumeM": 36.92
+          "volume": 37754870,
+          "volumeM": 37.75
         },
         {
           "date": "2026-12-03",
@@ -630,7 +630,7 @@
       "fiveDayPct": -1.63,
       "high5": 267.0,
       "low5": 251.11,
-      "avgVolume": 46136157.2,
+      "avgVolume": 46302397.8,
       "volTrend": "↓",
       "analysis": {
         "signal": "watch",
@@ -639,7 +639,7 @@
         "volumeSignal": "stable",
         "support": 256.13,
         "resistance": 261.66,
-        "generatedAt": "2026-12-05 03:12"
+        "generatedAt": "2026-12-06 02:51"
       }
     },
     {
@@ -654,8 +654,8 @@
           "open": 328.025,
           "high": 328.9244,
           "low": 312.8,
-          "volume": 26954106,
-          "volumeM": 26.95
+          "volume": 28288604,
+          "volumeM": 28.29
         },
         {
           "date": "2026-12-03",
@@ -701,7 +701,7 @@
       "fiveDayPct": -2.2,
       "high5": 346.06,
       "low5": 312.8,
-      "avgVolume": 24655246.2,
+      "avgVolume": 24922145.8,
       "volTrend": "↑",
       "analysis": {
         "signal": "watch",
@@ -710,7 +710,7 @@
         "volumeSignal": "volume surge",
         "support": 319.06,
         "resistance": 339.14,
-        "generatedAt": "2026-12-05 03:12"
+        "generatedAt": "2026-12-06 02:51"
       }
     }
   ],
