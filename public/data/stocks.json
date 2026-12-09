@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06 02:51:45",
-  "generatedDate": "2026-12-06",
+  "generatedAt": "2026-12-09 06:15:39",
+  "generatedDate": "2026-12-09",
   "stockCount": 10,
   "stocks": [
     {
@@ -8,6 +8,26 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corp",
       "prices": [
+        {
+          "date": "2026-12-08",
+          "dateShort": "12/08",
+          "close": 129.86,
+          "open": 130.77,
+          "high": 132.93,
+          "low": 128.75,
+          "volume": 229255357,
+          "volumeM": 229.26
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 130.87,
+          "open": 129.68,
+          "high": 132.46,
+          "low": 126.54,
+          "volume": 326673388,
+          "volumeM": 326.67
+        },
         {
           "date": "2026-12-04",
           "dateShort": "12/04",
@@ -37,396 +57,21 @@
           "low": 149.22,
           "volume": 206435675,
           "volumeM": 206.44
-        },
-        {
-          "date": "2026-12-01",
-          "dateShort": "12/01",
-          "close": 156.67,
-          "open": 157.035,
-          "high": 159.98,
-          "low": 155.5701,
-          "volume": 233019827,
-          "volumeM": 233.02
-        },
-        {
-          "date": "2026-11-30",
-          "dateShort": "11/30",
-          "close": 152.55,
-          "open": 147.32,
-          "high": 153.467,
-          "low": 146.875,
-          "volume": 282858205,
-          "volumeM": 282.86
         }
       ],
-      "fiveDayPct": -9.01,
-      "high5": 159.98,
-      "low5": 136.51,
-      "avgVolume": 265992388.8,
-      "volTrend": "↑",
-      "analysis": {
-        "signal": "sell",
-        "summary": "NVIDIA Corp五日走勢上升，累積變動-9.01%。成交量穩定。技術信號：賣出。",
-        "trend": "uptrend",
-        "volumeSignal": "stable",
-        "support": 139.24,
-        "resistance": 156.78,
-        "generatedAt": "2026-12-06 02:51"
-      }
-    },
-    {
-      "code": "MU",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "prices": [
-        {
-          "date": "2026-12-04",
-          "dateShort": "12/04",
-          "close": 727.08,
-          "open": 719.5,
-          "high": 743.43,
-          "low": 705.61,
-          "volume": 36435986,
-          "volumeM": 36.44
-        },
-        {
-          "date": "2026-12-03",
-          "dateShort": "12/03",
-          "close": 761.1,
-          "open": 738.47,
-          "high": 774.8,
-          "low": 736.01,
-          "volume": 34951617,
-          "volumeM": 34.95
-        },
-        {
-          "date": "2026-12-02",
-          "dateShort": "12/02",
-          "close": 719.51,
-          "open": 713.55,
-          "high": 759.72,
-          "low": 712.925,
-          "volume": 32932713,
-          "volumeM": 32.93
-        },
-        {
-          "date": "2026-12-01",
-          "dateShort": "12/01",
-          "close": 731.58,
-          "open": 707.58,
-          "high": 738.3,
-          "low": 686.64,
-          "volume": 37034596,
-          "volumeM": 37.03
-        },
-        {
-          "date": "2026-11-30",
-          "dateShort": "11/30",
-          "close": 690.46,
-          "open": 674.745,
-          "high": 703.4982,
-          "low": 669.84,
-          "volume": 41741834,
-          "volumeM": 41.74
-        }
-      ],
-      "fiveDayPct": 5.3,
-      "high5": 774.8,
-      "low5": 669.84,
-      "avgVolume": 36619349.2,
-      "volTrend": "↑",
-      "analysis": {
-        "signal": "hold",
-        "summary": "Micron Technology五日走勢下跌，累積變動+5.30%。成交量穩定。技術信號：持有。",
-        "trend": "downtrend",
-        "volumeSignal": "stable",
-        "support": 683.24,
-        "resistance": 759.3,
-        "generatedAt": "2026-12-06 02:51"
-      }
-    },
-    {
-      "code": "ANT",
-      "symbol": "ANT",
-      "name": "Anthropic PBC",
-      "prices": [
-        {
-          "date": "2026-12-04",
-          "dateShort": "12/04",
-          "close": 126.0,
-          "open": 120.52,
-          "high": 128.27,
-          "low": 111.52,
-          "volume": 189537306,
-          "volumeM": 189.54
-        },
-        {
-          "date": "2026-12-03",
-          "dateShort": "12/03",
-          "close": 121.04,
-          "open": 116.835,
-          "high": 123.2,
-          "low": 115.5,
-          "volume": 176425545,
-          "volumeM": 176.43
-        },
-        {
-          "date": "2026-12-02",
-          "dateShort": "12/02",
-          "close": 111.78,
-          "open": 106.9,
-          "high": 114.77,
-          "low": 106.3106,
-          "volume": 131169035,
-          "volumeM": 131.17
-        },
-        {
-          "date": "2026-12-01",
-          "dateShort": "12/01",
-          "close": 110.76,
-          "open": 104.89,
-          "high": 113.163,
-          "low": 101.4,
-          "volume": 180832915,
-          "volumeM": 180.83
-        },
-        {
-          "date": "2026-11-30",
-          "dateShort": "11/30",
-          "close": 106.45,
-          "open": 96.62,
-          "high": 109.0,
-          "low": 95.66,
-          "volume": 378657615,
-          "volumeM": 378.66
-        }
-      ],
-      "fiveDayPct": 18.37,
-      "high5": 128.27,
-      "low5": 95.66,
-      "avgVolume": 211324483.2,
-      "volTrend": "↑",
-      "analysis": {
-        "signal": "buy",
-        "summary": "Anthropic PBC五日走勢下跌，累積變動+18.37%。成交量放大。技術信號：買入。",
-        "trend": "downtrend",
-        "volumeSignal": "volume surge",
-        "support": 97.57,
-        "resistance": 125.7,
-        "generatedAt": "2026-12-06 02:51"
-      }
-    },
-    {
-      "code": "SNDK",
-      "symbol": "SNDK",
-      "name": "SanDisk Corp",
-      "prices": [
-        {
-          "date": "2026-12-04",
-          "dateShort": "12/04",
-          "close": 102.46,
-          "open": 96.675,
-          "high": 106.4761,
-          "low": 96.43,
-          "volume": 155570832,
-          "volumeM": 155.57
-        },
-        {
-          "date": "2026-12-03",
-          "dateShort": "12/03",
-          "close": 101.12,
-          "open": 93.73,
-          "high": 102.91,
-          "low": 93.67,
-          "volume": 152484686,
-          "volumeM": 152.48
-        },
-        {
-          "date": "2026-12-02",
-          "dateShort": "12/02",
-          "close": 90.07,
-          "open": 89.0,
-          "high": 92.8,
-          "low": 86.01,
-          "volume": 119081694,
-          "volumeM": 119.08
-        },
-        {
-          "date": "2026-12-01",
-          "dateShort": "12/01",
-          "close": 93.87,
-          "open": 89.565,
-          "high": 94.18,
-          "low": 85.26,
-          "volume": 137634247,
-          "volumeM": 137.63
-        },
-        {
-          "date": "2026-11-30",
-          "dateShort": "11/30",
-          "close": 89.83,
-          "open": 90.8,
-          "high": 94.51,
-          "low": 87.17,
-          "volume": 144638496,
-          "volumeM": 144.64
-        }
-      ],
-      "fiveDayPct": 14.06,
-      "high5": 106.4761,
-      "low5": 85.26,
-      "avgVolume": 141881991.0,
-      "volTrend": "↑",
-      "analysis": {
-        "signal": "hold",
-        "summary": "SanDisk Corp五日走勢下跌，累積變動+14.06%。成交量穩定。技術信號：持有。",
-        "trend": "downtrend",
-        "volumeSignal": "stable",
-        "support": 86.97,
-        "resistance": 104.35,
-        "generatedAt": "2026-12-06 02:51"
-      }
-    },
-    {
-      "code": "AMD",
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "prices": [
-        {
-          "date": "2026-12-04",
-          "dateShort": "12/04",
-          "close": 451.14,
-          "open": 465.19,
-          "high": 466.0,
-          "low": 441.35,
-          "volume": 34688852,
-          "volumeM": 34.69
-        },
-        {
-          "date": "2026-12-03",
-          "dateShort": "12/03",
-          "close": 490.43,
-          "open": 465.125,
-          "high": 492.77,
-          "low": 464.72,
-          "volume": 27957703,
-          "volumeM": 27.96
-        },
-        {
-          "date": "2026-12-02",
-          "dateShort": "12/02",
-          "close": 457.75,
-          "open": 453.95,
-          "high": 469.64,
-          "low": 452.08,
-          "volume": 23123857,
-          "volumeM": 23.12
-        },
-        {
-          "date": "2026-12-01",
-          "dateShort": "12/01",
-          "close": 463.7,
-          "open": 438.97,
-          "high": 467.6599,
-          "low": 434.68,
-          "volume": 29855661,
-          "volumeM": 29.86
-        },
-        {
-          "date": "2026-11-30",
-          "dateShort": "11/30",
-          "close": 427.78,
-          "open": 434.29,
-          "high": 437.32,
-          "low": 426.47,
-          "volume": 28664083,
-          "volumeM": 28.66
-        }
-      ],
-      "fiveDayPct": 5.46,
-      "high5": 492.77,
-      "low5": 426.47,
-      "avgVolume": 28858031.2,
+      "fiveDayPct": -14.41,
+      "high5": 153.43,
+      "low5": 126.54,
+      "avgVolume": 274002531.4,
       "volTrend": "↓",
       "analysis": {
-        "signal": "hold",
-        "summary": "Advanced Micro Devices五日走勢下跌，累積變動+5.46%。成交量穩定。技術信號：持有。",
-        "trend": "downtrend",
-        "volumeSignal": "stable",
-        "support": 435.0,
-        "resistance": 482.91,
-        "generatedAt": "2026-12-06 02:51"
-      }
-    },
-    {
-      "code": "MSFT",
-      "symbol": "MSFT",
-      "name": "Microsoft Corp",
-      "prices": [
-        {
-          "date": "2026-12-04",
-          "dateShort": "12/04",
-          "close": 450.0,
-          "open": 457.95,
-          "high": 459.16,
-          "low": 446.13,
-          "volume": 28213238,
-          "volumeM": 28.21
-        },
-        {
-          "date": "2026-12-03",
-          "dateShort": "12/03",
-          "close": 467.11,
-          "open": 470.31,
-          "high": 470.31,
-          "low": 465.51,
-          "volume": 20402326,
-          "volumeM": 20.4
-        },
-        {
-          "date": "2026-12-02",
-          "dateShort": "12/02",
-          "close": 476.54,
-          "open": 475.95,
-          "high": 478.22,
-          "low": 468.065,
-          "volume": 22974245,
-          "volumeM": 22.97
-        },
-        {
-          "date": "2026-12-01",
-          "dateShort": "12/01",
-          "close": 475.46,
-          "open": 484.3,
-          "high": 484.8,
-          "low": 471.96,
-          "volume": 34236996,
-          "volumeM": 34.24
-        },
-        {
-          "date": "2026-11-30",
-          "dateShort": "11/30",
-          "close": 487.2,
-          "open": 494.0,
-          "high": 495.9,
-          "low": 485.79,
-          "volume": 40284347,
-          "volumeM": 40.28
-        }
-      ],
-      "fiveDayPct": -7.64,
-      "high5": 495.9,
-      "low5": 446.13,
-      "avgVolume": 29222230.4,
-      "volTrend": "↑",
-      "analysis": {
         "signal": "sell",
-        "summary": "Microsoft Corp五日走勢上升，累積變動-7.64%。成交量放大。技術信號：賣出。",
+        "summary": "NVIDIA Corp五日走勢上升，累積變動-14.41%。成交量穩定。技術信號：賣出。",
         "trend": "uptrend",
-        "volumeSignal": "volume surge",
-        "support": 455.05,
-        "resistance": 485.98,
-        "generatedAt": "2026-12-06 02:51"
+        "volumeSignal": "stable",
+        "support": 129.07,
+        "resistance": 150.36,
+        "generatedAt": "2026-12-09 06:15"
       }
     },
     {
@@ -434,6 +79,26 @@
       "symbol": "AAPL",
       "name": "Apple",
       "prices": [
+        {
+          "date": "2026-12-08",
+          "dateShort": "12/08",
+          "close": 354.05,
+          "open": 350.63,
+          "high": 354.7,
+          "low": 348.16,
+          "volume": 38083153,
+          "volumeM": 38.08
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 349.46,
+          "open": 348.84,
+          "high": 352.16,
+          "low": 345.33,
+          "volume": 29713751,
+          "volumeM": 29.71
+        },
         {
           "date": "2026-12-04",
           "dateShort": "12/04",
@@ -463,41 +128,163 @@
           "low": 349.46,
           "volume": 30797279,
           "volumeM": 30.8
-        },
-        {
-          "date": "2026-12-01",
-          "dateShort": "12/01",
-          "close": 351.19,
-          "open": 350.985,
-          "high": 351.72,
-          "low": 348.45,
-          "volume": 38480745,
-          "volumeM": 38.48
-        },
-        {
-          "date": "2026-11-30",
-          "dateShort": "11/30",
-          "close": 354.0,
-          "open": 359.045,
-          "high": 359.44,
-          "low": 352.11,
-          "volume": 62214861,
-          "volumeM": 62.21
         }
       ],
-      "fiveDayPct": -2.3,
-      "high5": 359.44,
+      "fiveDayPct": 0.88,
+      "high5": 354.7,
       "low5": 343.72,
-      "avgVolume": 39887848.2,
+      "avgVolume": 33308107.8,
+      "volTrend": "↓",
+      "analysis": {
+        "signal": "hold",
+        "summary": "Apple五日走勢震盪，累積變動+0.88%。成交量穩定。技術信號：持有。",
+        "trend": "sideways",
+        "volumeSignal": "stable",
+        "support": 350.59,
+        "resistance": 347.61,
+        "generatedAt": "2026-12-09 06:15"
+      }
+    },
+    {
+      "code": "MU",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "prices": [
+        {
+          "date": "2026-12-08",
+          "dateShort": "12/08",
+          "close": 665.15,
+          "open": 682.305,
+          "high": 688.56,
+          "low": 658.35,
+          "volume": 25349153,
+          "volumeM": 25.35
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 678.12,
+          "open": 682.13,
+          "high": 682.13,
+          "low": 653.88,
+          "volume": 31041093,
+          "volumeM": 31.04
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 727.08,
+          "open": 719.5,
+          "high": 743.43,
+          "low": 705.61,
+          "volume": 36435986,
+          "volumeM": 36.44
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 761.1,
+          "open": 738.47,
+          "high": 774.8,
+          "low": 736.01,
+          "volume": 34951617,
+          "volumeM": 34.95
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 719.51,
+          "open": 713.55,
+          "high": 759.72,
+          "low": 712.925,
+          "volume": 32932713,
+          "volumeM": 32.93
+        }
+      ],
+      "fiveDayPct": -7.56,
+      "high5": 774.8,
+      "low5": 653.88,
+      "avgVolume": 32142112.4,
       "volTrend": "↑",
       "analysis": {
-        "signal": "watch",
-        "summary": "Apple五日走勢震盪，累積變動-2.30%。成交量放大。技術信號：觀望。",
+        "signal": "sell",
+        "summary": "Micron Technology五日走勢上升，累積變動-7.56%。成交量穩定。技術信號：賣出。",
+        "trend": "uptrend",
+        "volumeSignal": "stable",
+        "support": 666.96,
+        "resistance": 759.3,
+        "generatedAt": "2026-12-09 06:15"
+      }
+    },
+    {
+      "code": "MSFT",
+      "symbol": "MSFT",
+      "name": "Microsoft Corp",
+      "prices": [
+        {
+          "date": "2026-12-08",
+          "dateShort": "12/08",
+          "close": 476.88,
+          "open": 461.885,
+          "high": 477.83,
+          "low": 460.69,
+          "volume": 27315896,
+          "volumeM": 27.32
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 458.57,
+          "open": 457.3,
+          "high": 460.17,
+          "low": 450.52,
+          "volume": 22047251,
+          "volumeM": 22.05
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 450.0,
+          "open": 457.95,
+          "high": 459.16,
+          "low": 446.13,
+          "volume": 28213238,
+          "volumeM": 28.21
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 467.11,
+          "open": 470.31,
+          "high": 470.31,
+          "low": 465.51,
+          "volume": 20402326,
+          "volumeM": 20.4
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 476.54,
+          "open": 475.95,
+          "high": 478.22,
+          "low": 468.065,
+          "volume": 22974245,
+          "volumeM": 22.97
+        }
+      ],
+      "fiveDayPct": 0.07,
+      "high5": 478.22,
+      "low5": 446.13,
+      "avgVolume": 24190591.2,
+      "volTrend": "↓",
+      "analysis": {
+        "signal": "hold",
+        "summary": "Microsoft Corp五日走勢震盪，累積變動+0.07%。成交量穩定。技術信號：持有。",
         "trend": "sideways",
-        "volumeSignal": "volume surge",
-        "support": 350.59,
-        "resistance": 352.25,
-        "generatedAt": "2026-12-06 02:51"
+        "volumeSignal": "stable",
+        "support": 455.05,
+        "resistance": 468.66,
+        "generatedAt": "2026-12-09 06:15"
       }
     },
     {
@@ -505,6 +292,26 @@
       "symbol": "TSLA",
       "name": "Tesla",
       "prices": [
+        {
+          "date": "2026-12-08",
+          "dateShort": "12/08",
+          "close": 364.7,
+          "open": 360.03,
+          "high": 366.54,
+          "low": 351.93,
+          "volume": 41209607,
+          "volumeM": 41.21
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 368.12,
+          "open": 370.805,
+          "high": 371.6,
+          "low": 357.695,
+          "volume": 72765636,
+          "volumeM": 72.77
+        },
         {
           "date": "2026-12-04",
           "dateShort": "12/04",
@@ -534,112 +341,305 @@
           "low": 415.43,
           "volume": 26108363,
           "volumeM": 26.11
-        },
-        {
-          "date": "2026-12-01",
-          "dateShort": "12/01",
-          "close": 424.46,
-          "open": 417.745,
-          "high": 425.66,
-          "low": 413.13,
-          "volume": 35038924,
-          "volumeM": 35.04
-        },
-        {
-          "date": "2026-11-30",
-          "dateShort": "11/30",
-          "close": 413.73,
-          "open": 415.02,
-          "high": 417.0,
-          "low": 404.11,
-          "volume": 46547310,
-          "volumeM": 46.55
         }
       ],
-      "fiveDayPct": -0.74,
+      "fiveDayPct": -14.11,
       "high5": 430.5,
-      "low5": 404.11,
-      "avgVolume": 32820958.6,
-      "volTrend": "↑",
+      "low5": 351.93,
+      "avgVolume": 39298760.4,
+      "volTrend": "↓",
       "analysis": {
-        "signal": "hold",
-        "summary": "Tesla五日走勢震盪，累積變動-0.74%。成交量放大。技術信號：持有。",
-        "trend": "sideways",
-        "volumeSignal": "volume surge",
-        "support": 412.19,
+        "signal": "sell",
+        "summary": "Tesla五日走勢上升，累積變動-14.11%。成交量萎縮。技術信號：賣出。",
+        "trend": "uptrend",
+        "volumeSignal": "volume decline",
+        "support": 358.97,
         "resistance": 421.89,
-        "generatedAt": "2026-12-06 02:51"
+        "generatedAt": "2026-12-09 06:15"
       }
     },
     {
-      "code": "AMZN",
-      "symbol": "AMZN",
-      "name": "Amazon.com",
+      "code": "GOOGL",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
       "prices": [
+        {
+          "date": "2026-12-08",
+          "dateShort": "12/08",
+          "close": 284.55,
+          "open": 289.62,
+          "high": 290.39,
+          "low": 283.87,
+          "volume": 32747998,
+          "volumeM": 32.75
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 287.75,
+          "open": 290.52,
+          "high": 291.76,
+          "low": 286.74,
+          "volume": 25618877,
+          "volumeM": 25.62
+        },
         {
           "date": "2026-12-04",
           "dateShort": "12/04",
-          "close": 254.52,
-          "open": 255.93,
-          "high": 259.43,
-          "low": 252.33,
-          "volume": 37754870,
-          "volumeM": 37.75
+          "close": 285.39,
+          "open": 289.53,
+          "high": 294.42,
+          "low": 283.3405,
+          "volume": 28817062,
+          "volumeM": 28.82
         },
         {
           "date": "2026-12-03",
           "dateShort": "12/03",
-          "close": 258.78,
-          "open": 258.13,
-          "high": 260.96,
-          "low": 255.176,
-          "volume": 34343734,
-          "volumeM": 34.34
+          "close": 291.71,
+          "open": 289.91,
+          "high": 292.15,
+          "low": 288.772,
+          "volume": 27488650,
+          "volumeM": 27.49
         },
         {
           "date": "2026-12-02",
           "dateShort": "12/02",
-          "close": 262.47,
-          "open": 264.95,
-          "high": 267.0,
-          "low": 260.8907,
-          "volume": 56888508,
-          "volumeM": 56.89
-        },
-        {
-          "date": "2026-12-01",
-          "dateShort": "12/01",
-          "close": 262.48,
-          "open": 254.2,
-          "high": 262.96,
-          "low": 251.11,
-          "volume": 56756432,
-          "volumeM": 56.76
-        },
-        {
-          "date": "2026-11-30",
-          "dateShort": "11/30",
-          "close": 258.74,
-          "open": 256.69,
-          "high": 261.19,
-          "low": 255.6306,
-          "volume": 45768445,
-          "volumeM": 45.77
+          "close": 291.63,
+          "open": 298.42,
+          "high": 299.935,
+          "low": 290.8,
+          "volume": 35797341,
+          "volumeM": 35.8
         }
       ],
-      "fiveDayPct": -1.63,
-      "high5": 267.0,
-      "low5": 251.11,
-      "avgVolume": 46302397.8,
-      "volTrend": "↓",
+      "fiveDayPct": -2.43,
+      "high5": 299.935,
+      "low5": 283.3405,
+      "avgVolume": 30093985.6,
+      "volTrend": "↑",
       "analysis": {
         "signal": "watch",
-        "summary": "Amazon.com五日走勢震盪，累積變動-1.63%。成交量穩定。技術信號：觀望。",
+        "summary": "Alphabet五日走勢震盪，累積變動-2.43%。成交量穩定。技術信號：觀望。",
         "trend": "sideways",
         "volumeSignal": "stable",
-        "support": 256.13,
-        "resistance": 261.66,
-        "generatedAt": "2026-12-06 02:51"
+        "support": 289.01,
+        "resistance": 293.94,
+        "generatedAt": "2026-12-09 06:15"
+      }
+    },
+    {
+      "code": "META",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "prices": [
+        {
+          "date": "2026-12-08",
+          "dateShort": "12/08",
+          "close": 660.62,
+          "open": 659.965,
+          "high": 669.2999,
+          "low": 655.2,
+          "volume": 16846201,
+          "volumeM": 16.85
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 650.6,
+          "open": 638.055,
+          "high": 659.18,
+          "low": 637.32,
+          "volume": 15585747,
+          "volumeM": 15.59
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 625.7,
+          "open": 631.17,
+          "high": 651.285,
+          "low": 622.45,
+          "volume": 13634138,
+          "volumeM": 13.63
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 627.51,
+          "open": 636.37,
+          "high": 636.97,
+          "low": 625.0,
+          "volume": 10509152,
+          "volumeM": 10.51
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 646.3,
+          "open": 651.24,
+          "high": 655.75,
+          "low": 637.707,
+          "volume": 12072260,
+          "volumeM": 12.07
+        }
+      ],
+      "fiveDayPct": 2.22,
+      "high5": 669.2999,
+      "low5": 622.45,
+      "avgVolume": 13729499.6,
+      "volTrend": "↓",
+      "analysis": {
+        "signal": "hold",
+        "summary": "Meta Platforms五日走勢下跌，累積變動+2.22%。成交量穩定。技術信號：持有。",
+        "trend": "downtrend",
+        "volumeSignal": "stable",
+        "support": 634.9,
+        "resistance": 655.91,
+        "generatedAt": "2026-12-09 06:15"
+      }
+    },
+    {
+      "code": "SPCX",
+      "symbol": "SPCX",
+      "name": "Space Exploration Technologies Corp.",
+      "prices": [
+        {
+          "date": "2026-12-08",
+          "dateShort": "12/08",
+          "close": 135.125,
+          "open": 128.465,
+          "high": 135.6498,
+          "low": 127.98,
+          "volume": 80361702,
+          "volumeM": 80.36
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 128.2,
+          "open": 131.66,
+          "high": 132.72,
+          "low": 126.88,
+          "volume": 83900731,
+          "volumeM": 83.9
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 132.01,
+          "open": 136.11,
+          "high": 137.68,
+          "low": 130.69,
+          "volume": 71974552,
+          "volumeM": 71.97
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 138.74,
+          "open": 138.41,
+          "high": 140.76,
+          "low": 137.71,
+          "volume": 68760778,
+          "volumeM": 68.76
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 139.87,
+          "open": 135.245,
+          "high": 140.28,
+          "low": 135.245,
+          "volume": 58239806,
+          "volumeM": 58.24
+        }
+      ],
+      "fiveDayPct": -3.39,
+      "high5": 140.76,
+      "low5": 126.88,
+      "avgVolume": 72647513.8,
+      "volTrend": "↓",
+      "analysis": {
+        "signal": "sell",
+        "summary": "Space Exploration Technologies Corp.五日走勢上升，累積變動-3.39%。成交量穩定。技術信號：賣出。",
+        "trend": "uptrend",
+        "volumeSignal": "stable",
+        "support": 129.42,
+        "resistance": 137.94,
+        "generatedAt": "2026-12-09 06:15"
+      }
+    },
+    {
+      "code": "ANT",
+      "symbol": "ANT",
+      "name": "Anthropic PBC",
+      "prices": [
+        {
+          "date": "2026-12-08",
+          "dateShort": "12/08",
+          "close": 116.8,
+          "open": 114.595,
+          "high": 120.24,
+          "low": 110.48,
+          "volume": 99083619,
+          "volumeM": 99.08
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 115.68,
+          "open": 118.8,
+          "high": 120.15,
+          "low": 113.73,
+          "volume": 111396529,
+          "volumeM": 111.4
+        },
+        {
+          "date": "2026-12-04",
+          "dateShort": "12/04",
+          "close": 126.0,
+          "open": 120.52,
+          "high": 128.27,
+          "low": 111.52,
+          "volume": 189537306,
+          "volumeM": 189.54
+        },
+        {
+          "date": "2026-12-03",
+          "dateShort": "12/03",
+          "close": 121.04,
+          "open": 116.835,
+          "high": 123.2,
+          "low": 115.5,
+          "volume": 176425545,
+          "volumeM": 176.43
+        },
+        {
+          "date": "2026-12-02",
+          "dateShort": "12/02",
+          "close": 111.78,
+          "open": 106.9,
+          "high": 114.77,
+          "low": 106.3106,
+          "volume": 131169035,
+          "volumeM": 131.17
+        }
+      ],
+      "fiveDayPct": 4.49,
+      "high5": 128.27,
+      "low5": 106.3106,
+      "avgVolume": 141522406.8,
+      "volTrend": "↓",
+      "analysis": {
+        "signal": "buy",
+        "summary": "Anthropic PBC五日走勢上升，累積變動+4.49%。成交量穩定。技術信號：買入。",
+        "trend": "uptrend",
+        "volumeSignal": "stable",
+        "support": 108.44,
+        "resistance": 125.7,
+        "generatedAt": "2026-12-09 06:15"
       }
     },
     {
@@ -647,6 +647,26 @@
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
       "prices": [
+        {
+          "date": "2026-12-08",
+          "dateShort": "12/08",
+          "close": 312.04,
+          "open": 311.905,
+          "high": 315.1,
+          "low": 305.55,
+          "volume": 24124289,
+          "volumeM": 24.12
+        },
+        {
+          "date": "2026-12-07",
+          "dateShort": "12/07",
+          "close": 310.22,
+          "open": 306.63,
+          "high": 311.5,
+          "low": 300.75,
+          "volume": 22526725,
+          "volumeM": 22.53
+        },
         {
           "date": "2026-12-04",
           "dateShort": "12/04",
@@ -676,43 +696,23 @@
           "low": 334.93,
           "volume": 17673752,
           "volumeM": 17.67
-        },
-        {
-          "date": "2026-12-01",
-          "dateShort": "12/01",
-          "close": 341.86,
-          "open": 332.51,
-          "high": 346.06,
-          "low": 330.0,
-          "volume": 26396888,
-          "volumeM": 26.4
-        },
-        {
-          "date": "2026-11-30",
-          "dateShort": "11/30",
-          "close": 324.3,
-          "open": 323.03,
-          "high": 329.815,
-          "low": 318.8032,
-          "volume": 35686767,
-          "volumeM": 35.69
         }
       ],
-      "fiveDayPct": -2.2,
-      "high5": 346.06,
-      "low5": 312.8,
-      "avgVolume": 24922145.8,
-      "volTrend": "↑",
+      "fiveDayPct": -8.32,
+      "high5": 345.67,
+      "low5": 300.75,
+      "avgVolume": 21835617.6,
+      "volTrend": "↓",
       "analysis": {
-        "signal": "watch",
-        "summary": "Broadcom Inc.五日走勢震盪，累積變動-2.20%。成交量放大。技術信號：觀望。",
-        "trend": "sideways",
-        "volumeSignal": "volume surge",
-        "support": 319.06,
-        "resistance": 339.14,
-        "generatedAt": "2026-12-06 02:51"
+        "signal": "sell",
+        "summary": "Broadcom Inc.五日走勢上升，累積變動-8.32%。成交量萎縮。技術信號：賣出。",
+        "trend": "uptrend",
+        "volumeSignal": "volume decline",
+        "support": 306.76,
+        "resistance": 338.76,
+        "generatedAt": "2026-12-09 06:15"
       }
     }
   ],
-  "aiSummary": "今日追蹤 10 檔熱門美股，五日整體平均上漲1.97%。表現最佳：Anthropic PBC（ANT）+18.37%，表現最弱：NVIDIA Corp（NVDA）-9.01%。上漲 4 檔，下跌 6 檔。"
+  "aiSummary": "今日追蹤 10 檔熱門美股，五日整體平均下跌4.26%。表現最佳：Anthropic PBC（ANT）+4.49%，表現最弱：NVIDIA Corp（NVDA）-14.41%。上漲 4 檔，下跌 6 檔。"
 }
