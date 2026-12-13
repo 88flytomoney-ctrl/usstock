@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12 11:35:15",
-  "generatedDate": "2026-12-12",
+  "generatedAt": "2026-12-13 09:20:37",
+  "generatedDate": "2026-12-13",
   "stockCount": 10,
   "stocks": [
     {
@@ -71,7 +71,7 @@
         "volumeSignal": "stable",
         "support": 126.36,
         "resistance": 131.7,
-        "generatedAt": "2026-12-12 11:35"
+        "generatedAt": "2026-12-13 09:20"
       }
     },
     {
@@ -142,7 +142,7 @@
         "volumeSignal": "volume decline",
         "support": 129.42,
         "resistance": 143.96,
-        "generatedAt": "2026-12-12 11:35"
+        "generatedAt": "2026-12-13 09:20"
       }
     },
     {
@@ -213,7 +213,7 @@
         "volumeSignal": "volume decline",
         "support": 666.96,
         "resistance": 761.2,
-        "generatedAt": "2026-12-12 11:35"
+        "generatedAt": "2026-12-13 09:20"
       }
     },
     {
@@ -284,7 +284,7 @@
         "volumeSignal": "volume decline",
         "support": 306.76,
         "resistance": 346.16,
-        "generatedAt": "2026-12-12 11:35"
+        "generatedAt": "2026-12-13 09:20"
       }
     },
     {
@@ -355,7 +355,7 @@
         "volumeSignal": "stable",
         "support": 112.69,
         "resistance": 121.8,
-        "generatedAt": "2026-12-12 11:35"
+        "generatedAt": "2026-12-13 09:20"
       }
     },
     {
@@ -426,7 +426,7 @@
         "volumeSignal": "stable",
         "support": 267.31,
         "resistance": 285.92,
-        "generatedAt": "2026-12-12 11:35"
+        "generatedAt": "2026-12-13 09:20"
       }
     },
     {
@@ -497,7 +497,7 @@
         "volumeSignal": "stable",
         "support": 650.07,
         "resistance": 674.24,
-        "generatedAt": "2026-12-12 11:35"
+        "generatedAt": "2026-12-13 09:20"
       }
     },
     {
@@ -568,7 +568,7 @@
         "volumeSignal": "volume surge",
         "support": 350.47,
         "resistance": 364.17,
-        "generatedAt": "2026-12-12 11:35"
+        "generatedAt": "2026-12-13 09:20"
       }
     },
     {
@@ -639,7 +639,7 @@
         "volumeSignal": "stable",
         "support": 344.91,
         "resistance": 347.61,
-        "generatedAt": "2026-12-12 11:35"
+        "generatedAt": "2026-12-13 09:20"
       }
     },
     {
@@ -710,7 +710,7 @@
         "volumeSignal": "stable",
         "support": 410.74,
         "resistance": 437.57,
-        "generatedAt": "2026-12-12 11:35"
+        "generatedAt": "2026-12-13 09:20"
       }
     }
   ],
