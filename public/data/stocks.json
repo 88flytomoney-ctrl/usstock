@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19 00:57:48",
-  "generatedDate": "2026-12-19",
+  "generatedAt": "2026-12-20 00:13:12",
+  "generatedDate": "2026-12-20",
   "stockCount": 10,
   "stocks": [
     {
@@ -15,8 +15,8 @@
           "open": 375.495,
           "high": 393.82,
           "low": 374.591,
-          "volume": 56641670,
-          "volumeM": 56.64
+          "volume": 57381647,
+          "volumeM": 57.38
         },
         {
           "date": "2026-12-17",
@@ -62,7 +62,7 @@
       "fiveDayPct": 8.48,
       "high5": 393.82,
       "low5": 349.0303,
-      "avgVolume": 37200995.2,
+      "avgVolume": 37348990.6,
       "volTrend": "↑",
       "analysis": {
         "signal": "hold",
@@ -71,7 +71,7 @@
         "volumeSignal": "stable",
         "support": 356.01,
         "resistance": 385.94,
-        "generatedAt": "2026-12-19 00:57"
+        "generatedAt": "2026-12-20 00:13"
       }
     },
     {
@@ -86,8 +86,8 @@
           "open": 137.685,
           "high": 141.715,
           "low": 134.57,
-          "volume": 373800643,
-          "volumeM": 373.8
+          "volume": 380979974,
+          "volumeM": 380.98
         },
         {
           "date": "2026-12-17",
@@ -133,7 +133,7 @@
       "fiveDayPct": 14.24,
       "high5": 141.715,
       "low5": 118.25,
-      "avgVolume": 319137181.8,
+      "avgVolume": 320573048.0,
       "volTrend": "↓",
       "analysis": {
         "signal": "hold",
@@ -142,7 +142,7 @@
         "volumeSignal": "stable",
         "support": 120.62,
         "resistance": 138.88,
-        "generatedAt": "2026-12-19 00:57"
+        "generatedAt": "2026-12-20 00:13"
       }
     },
     {
@@ -157,8 +157,8 @@
           "open": 331.72,
           "high": 338.8,
           "low": 326.33,
-          "volume": 144434628,
-          "volumeM": 144.43
+          "volume": 146212118,
+          "volumeM": 146.21
         },
         {
           "date": "2026-12-17",
@@ -204,7 +204,7 @@
       "fiveDayPct": 1.53,
       "high5": 340.46,
       "low5": 323.2,
-      "avgVolume": 69815741.4,
+      "avgVolume": 70171239.4,
       "volTrend": "↓",
       "analysis": {
         "signal": "hold",
@@ -213,7 +213,7 @@
         "volumeSignal": "volume decline",
         "support": 329.66,
         "resistance": 333.65,
-        "generatedAt": "2026-12-19 00:57"
+        "generatedAt": "2026-12-20 00:13"
       }
     },
     {
@@ -228,8 +228,8 @@
           "open": 445.22,
           "high": 453.76,
           "low": 441.78,
-          "volume": 61846499,
-          "volumeM": 61.85
+          "volume": 62871073,
+          "volumeM": 62.87
         },
         {
           "date": "2026-12-17",
@@ -275,7 +275,7 @@
       "fiveDayPct": 5.6,
       "high5": 453.76,
       "low5": 418.67,
-      "avgVolume": 37378236.8,
+      "avgVolume": 37583151.6,
       "volTrend": "↓",
       "analysis": {
         "signal": "hold",
@@ -284,7 +284,7 @@
         "volumeSignal": "volume decline",
         "support": 427.04,
         "resistance": 444.68,
-        "generatedAt": "2026-12-19 00:57"
+        "generatedAt": "2026-12-20 00:13"
       }
     },
     {
@@ -299,8 +299,8 @@
           "open": 710.755,
           "high": 716.38,
           "low": 706.7015,
-          "volume": 19519981,
-          "volumeM": 19.52
+          "volume": 19704090,
+          "volumeM": 19.7
         },
         {
           "date": "2026-12-17",
@@ -346,7 +346,7 @@
       "fiveDayPct": 8.09,
       "high5": 716.38,
       "low5": 657.19,
-      "avgVolume": 15626534.8,
+      "avgVolume": 15663356.6,
       "volTrend": "↑",
       "analysis": {
         "signal": "hold",
@@ -355,7 +355,7 @@
         "volumeSignal": "stable",
         "support": 670.33,
         "resistance": 702.05,
-        "generatedAt": "2026-12-19 00:57"
+        "generatedAt": "2026-12-20 00:13"
       }
     },
     {
@@ -370,8 +370,8 @@
           "open": 279.32,
           "high": 283.2695,
           "low": 276.03,
-          "volume": 56945543,
-          "volumeM": 56.95
+          "volume": 59693567,
+          "volumeM": 59.69
         },
         {
           "date": "2026-12-17",
@@ -417,7 +417,7 @@
       "fiveDayPct": 5.96,
       "high5": 283.2695,
       "low5": 259.0,
-      "avgVolume": 38266605.4,
+      "avgVolume": 38816210.2,
       "volTrend": "↓",
       "analysis": {
         "signal": "hold",
@@ -426,7 +426,7 @@
         "volumeSignal": "stable",
         "support": 264.18,
         "resistance": 277.6,
-        "generatedAt": "2026-12-19 00:57"
+        "generatedAt": "2026-12-20 00:13"
       }
     },
     {
@@ -441,8 +441,8 @@
           "open": 260.9,
           "high": 266.705,
           "low": 258.8901,
-          "volume": 89055204,
-          "volumeM": 89.06
+          "volume": 89711697,
+          "volumeM": 89.71
         },
         {
           "date": "2026-12-17",
@@ -488,7 +488,7 @@
       "fiveDayPct": 4.38,
       "high5": 266.705,
       "low5": 245.56,
-      "avgVolume": 52431859.0,
+      "avgVolume": 52563157.6,
       "volTrend": "↓",
       "analysis": {
         "signal": "hold",
@@ -497,7 +497,7 @@
         "volumeSignal": "volume decline",
         "support": 250.47,
         "resistance": 261.37,
-        "generatedAt": "2026-12-19 00:57"
+        "generatedAt": "2026-12-20 00:13"
       }
     },
     {
@@ -512,8 +512,8 @@
           "open": 502.1,
           "high": 515.64,
           "low": 491.23,
-          "volume": 34546713,
-          "volumeM": 34.55
+          "volume": 35097368,
+          "volumeM": 35.1
         },
         {
           "date": "2026-12-17",
@@ -559,7 +559,7 @@
       "fiveDayPct": 25.54,
       "high5": 515.64,
       "low5": 403.6879,
-      "avgVolume": 28542662.2,
+      "avgVolume": 28652793.2,
       "volTrend": "↓",
       "analysis": {
         "signal": "hold",
@@ -568,7 +568,7 @@
         "volumeSignal": "stable",
         "support": 411.76,
         "resistance": 505.33,
-        "generatedAt": "2026-12-19 00:57"
+        "generatedAt": "2026-12-20 00:13"
       }
     },
     {
@@ -583,8 +583,8 @@
           "open": 385.59,
           "high": 395.0,
           "low": 381.96,
-          "volume": 98498426,
-          "volumeM": 98.5
+          "volume": 100374488,
+          "volumeM": 100.37
         },
         {
           "date": "2026-12-17",
@@ -630,7 +630,7 @@
       "fiveDayPct": 12.33,
       "high5": 395.0,
       "low5": 348.07,
-      "avgVolume": 49665767.6,
+      "avgVolume": 50040980.0,
       "volTrend": "↓",
       "analysis": {
         "signal": "hold",
@@ -639,7 +639,7 @@
         "volumeSignal": "volume decline",
         "support": 355.03,
         "resistance": 387.1,
-        "generatedAt": "2026-12-19 00:57"
+        "generatedAt": "2026-12-20 00:13"
       }
     },
     {
@@ -654,8 +654,8 @@
           "open": 60.87,
           "high": 62.27,
           "low": 60.4,
-          "volume": 87737580,
-          "volumeM": 87.74
+          "volume": 89350673,
+          "volumeM": 89.35
         },
         {
           "date": "2026-12-17",
@@ -701,7 +701,7 @@
       "fiveDayPct": 3.57,
       "high5": 62.27,
       "low5": 57.95,
-      "avgVolume": 54213991.0,
+      "avgVolume": 54536609.6,
       "volTrend": "↓",
       "analysis": {
         "signal": "hold",
@@ -710,7 +710,7 @@
         "volumeSignal": "stable",
         "support": 59.11,
         "resistance": 61.02,
-        "generatedAt": "2026-12-19 00:57"
+        "generatedAt": "2026-12-20 00:13"
       }
     }
   ],
