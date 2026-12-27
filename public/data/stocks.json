@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26 01:54:19",
-  "generatedDate": "2026-12-26",
+  "generatedAt": "2026-12-27 01:05:14",
+  "generatedDate": "2026-12-27",
   "stockCount": 10,
   "stocks": [
     {
@@ -8,16 +8,6 @@
       "symbol": "TSLA",
       "name": "Tesla Inc",
       "prices": [
-        {
-          "date": "2026-12-25",
-          "dateShort": "12/25",
-          "close": 393.52,
-          "open": 393.52,
-          "high": 393.52,
-          "low": 393.52,
-          "volume": 0,
-          "volumeM": 0.0
-        },
         {
           "date": "2026-12-24",
           "dateShort": "12/24",
@@ -57,21 +47,31 @@
           "low": 391.31,
           "volume": 27121608,
           "volumeM": 27.12
+        },
+        {
+          "date": "2026-12-18",
+          "dateShort": "12/18",
+          "close": 393.33,
+          "open": 375.495,
+          "high": 393.82,
+          "low": 374.591,
+          "volume": 57381647,
+          "volumeM": 57.38
         }
       ],
-      "fiveDayPct": 0.51,
+      "fiveDayPct": 0.05,
       "high5": 406.2,
-      "low5": 382.68,
-      "avgVolume": 16047182.2,
+      "low5": 374.591,
+      "avgVolume": 27523511.6,
       "volTrend": "↑",
       "analysis": {
         "signal": "buy",
-        "summary": "Tesla Inc五日走勢震盪，累積變動+0.51%。成交量放大。技術信號：買入。",
+        "summary": "Tesla Inc五日走勢震盪，累積變動+0.05%。成交量放大。技術信號：買入。",
         "trend": "sideways",
         "volumeSignal": "volume surge",
-        "support": 390.33,
+        "support": 382.08,
         "resistance": 398.08,
-        "generatedAt": "2026-12-26 01:54"
+        "generatedAt": "2026-12-27 01:05"
       }
     },
     {
@@ -79,16 +79,6 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "prices": [
-        {
-          "date": "2026-12-25",
-          "dateShort": "12/25",
-          "close": 141.83,
-          "open": 141.83,
-          "high": 141.83,
-          "low": 141.83,
-          "volume": 0,
-          "volumeM": 0.0
-        },
         {
           "date": "2026-12-24",
           "dateShort": "12/24",
@@ -128,21 +118,31 @@
           "low": 140.19,
           "volume": 239768316,
           "volumeM": 239.77
+        },
+        {
+          "date": "2026-12-18",
+          "dateShort": "12/18",
+          "close": 141.22,
+          "open": 137.685,
+          "high": 141.715,
+          "low": 134.57,
+          "volume": 380979974,
+          "volumeM": 380.98
         }
       ],
-      "fiveDayPct": 0.28,
+      "fiveDayPct": 0.43,
       "high5": 145.93,
       "low5": 133.6065,
-      "avgVolume": 152814630.0,
+      "avgVolume": 229010624.8,
       "volTrend": "↑",
       "analysis": {
         "signal": "buy",
-        "summary": "NVIDIA Corporation五日走勢震盪，累積變動+0.28%。成交量放大。技術信號：買入。",
+        "summary": "NVIDIA Corporation五日走勢震盪，累積變動+0.43%。成交量放大。技術信號：買入。",
         "trend": "sideways",
         "volumeSignal": "volume surge",
         "support": 136.28,
         "resistance": 143.01,
-        "generatedAt": "2026-12-26 01:54"
+        "generatedAt": "2026-12-27 01:05"
       }
     },
     {
@@ -150,16 +150,6 @@
       "symbol": "AAPL",
       "name": "Apple Inc",
       "prices": [
-        {
-          "date": "2026-12-25",
-          "dateShort": "12/25",
-          "close": 345.67,
-          "open": 345.67,
-          "high": 345.67,
-          "low": 345.67,
-          "volume": 0,
-          "volumeM": 0.0
-        },
         {
           "date": "2026-12-24",
           "dateShort": "12/24",
@@ -199,21 +189,31 @@
           "low": 336.0,
           "volume": 39085316,
           "volumeM": 39.09
+        },
+        {
+          "date": "2026-12-18",
+          "dateShort": "12/18",
+          "close": 337.76,
+          "open": 331.72,
+          "high": 338.8,
+          "low": 326.33,
+          "volume": 146212118,
+          "volumeM": 146.21
         }
       ],
-      "fiveDayPct": 1.07,
+      "fiveDayPct": 2.34,
       "high5": 345.83,
-      "low5": 336.0,
-      "avgVolume": 21799375.8,
+      "low5": 326.33,
+      "avgVolume": 51041799.4,
       "volTrend": "↑",
       "analysis": {
         "signal": "buy",
-        "summary": "Apple Inc五日走勢震盪，累積變動+1.07%。成交量放大。技術信號：買入。",
+        "summary": "Apple Inc五日走勢震盪，累積變動+2.34%。成交量放大。技術信號：買入。",
         "trend": "sideways",
         "volumeSignal": "volume surge",
-        "support": 342.72,
+        "support": 332.86,
         "resistance": 338.91,
-        "generatedAt": "2026-12-26 01:54"
+        "generatedAt": "2026-12-27 01:05"
       }
     },
     {
@@ -221,16 +221,6 @@
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
       "prices": [
-        {
-          "date": "2026-12-25",
-          "dateShort": "12/25",
-          "close": 466.63,
-          "open": 466.63,
-          "high": 466.63,
-          "low": 466.63,
-          "volume": 0,
-          "volumeM": 0.0
-        },
         {
           "date": "2026-12-24",
           "dateShort": "12/24",
@@ -270,21 +260,31 @@
           "low": 458.32,
           "volume": 28512725,
           "volumeM": 28.51
+        },
+        {
+          "date": "2026-12-18",
+          "dateShort": "12/18",
+          "close": 452.15,
+          "open": 445.22,
+          "high": 453.76,
+          "low": 441.78,
+          "volume": 62871073,
+          "volumeM": 62.87
         }
       ],
-      "fiveDayPct": 1.72,
+      "fiveDayPct": 3.2,
       "high5": 466.88,
-      "low5": 454.6,
-      "avgVolume": 13294697.6,
+      "low5": 441.78,
+      "avgVolume": 25868912.2,
       "volTrend": "↑",
       "analysis": {
         "signal": "buy",
-        "summary": "Microsoft Corporation五日走勢震盪，累積變動+1.72%。成交量放大。技術信號：買入。",
+        "summary": "Microsoft Corporation五日走勢震盪，累積變動+3.20%。成交量放大。技術信號：買入。",
         "trend": "sideways",
         "volumeSignal": "volume surge",
-        "support": 463.69,
+        "support": 450.62,
         "resistance": 457.54,
-        "generatedAt": "2026-12-26 01:54"
+        "generatedAt": "2026-12-27 01:05"
       }
     },
     {
@@ -292,16 +292,6 @@
       "symbol": "META",
       "name": "Meta Platforms Inc",
       "prices": [
-        {
-          "date": "2026-12-25",
-          "dateShort": "12/25",
-          "close": 736.89,
-          "open": 736.89,
-          "high": 736.89,
-          "low": 736.89,
-          "volume": 0,
-          "volumeM": 0.0
-        },
         {
           "date": "2026-12-24",
           "dateShort": "12/24",
@@ -341,21 +331,31 @@
           "low": 721.45,
           "volume": 14089252,
           "volumeM": 14.09
+        },
+        {
+          "date": "2026-12-18",
+          "dateShort": "12/18",
+          "close": 712.46,
+          "open": 710.755,
+          "high": 716.38,
+          "low": 706.7015,
+          "volume": 19704090,
+          "volumeM": 19.7
         }
       ],
-      "fiveDayPct": 1.99,
+      "fiveDayPct": 3.43,
       "high5": 744.64,
-      "low5": 721.45,
-      "avgVolume": 7919442.8,
+      "low5": 706.7015,
+      "avgVolume": 11860260.8,
       "volTrend": "↑",
       "analysis": {
         "signal": "buy",
-        "summary": "Meta Platforms Inc五日走勢震盪，累積變動+1.99%。成交量放大。技術信號：買入。",
+        "summary": "Meta Platforms Inc五日走勢震盪，累積變動+3.43%。成交量放大。技術信號：買入。",
         "trend": "sideways",
         "volumeSignal": "volume surge",
-        "support": 735.88,
+        "support": 720.84,
         "resistance": 729.75,
-        "generatedAt": "2026-12-26 01:54"
+        "generatedAt": "2026-12-27 01:05"
       }
     },
     {
@@ -363,16 +363,6 @@
       "symbol": "GOOGL",
       "name": "Alphabet Inc (Class A)",
       "prices": [
-        {
-          "date": "2026-12-25",
-          "dateShort": "12/25",
-          "close": 292.91,
-          "open": 292.91,
-          "high": 292.91,
-          "low": 292.91,
-          "volume": 0,
-          "volumeM": 0.0
-        },
         {
           "date": "2026-12-24",
           "dateShort": "12/24",
@@ -412,21 +402,31 @@
           "low": 288.48,
           "volume": 37840700,
           "volumeM": 37.84
+        },
+        {
+          "date": "2026-12-18",
+          "dateShort": "12/18",
+          "close": 282.49,
+          "open": 279.32,
+          "high": 283.2695,
+          "low": 276.03,
+          "volume": 59693567,
+          "volumeM": 59.69
         }
       ],
-      "fiveDayPct": 0.95,
+      "fiveDayPct": 3.69,
       "high5": 296.69,
-      "low5": 286.7172,
-      "avgVolume": 18638859.0,
+      "low5": 276.03,
+      "avgVolume": 30577572.4,
       "volTrend": "↑",
       "analysis": {
         "signal": "buy",
-        "summary": "Alphabet Inc (Class A)五日走勢震盪，累積變動+0.95%。成交量放大。技術信號：買入。",
+        "summary": "Alphabet Inc (Class A)五日走勢震盪，累積變動+3.69%。成交量放大。技術信號：買入。",
         "trend": "sideways",
         "volumeSignal": "volume surge",
-        "support": 292.45,
+        "support": 281.55,
         "resistance": 290.76,
-        "generatedAt": "2026-12-26 01:54"
+        "generatedAt": "2026-12-27 01:05"
       }
     },
     {
@@ -434,16 +434,6 @@
       "symbol": "AMZN",
       "name": "Amazon.com Inc",
       "prices": [
-        {
-          "date": "2026-12-25",
-          "dateShort": "12/25",
-          "close": 274.21,
-          "open": 274.21,
-          "high": 274.21,
-          "low": 274.21,
-          "volume": 0,
-          "volumeM": 0.0
-        },
         {
           "date": "2026-12-24",
           "dateShort": "12/24",
@@ -483,21 +473,31 @@
           "low": 267.0301,
           "volume": 42075885,
           "volumeM": 42.08
+        },
+        {
+          "date": "2026-12-18",
+          "dateShort": "12/18",
+          "close": 264.38,
+          "open": 260.9,
+          "high": 266.705,
+          "low": 258.8901,
+          "volume": 89711697,
+          "volumeM": 89.71
         }
       ],
-      "fiveDayPct": 1.7,
+      "fiveDayPct": 3.72,
       "high5": 275.6,
-      "low5": 267.0301,
-      "avgVolume": 23798568.0,
+      "low5": 258.8901,
+      "avgVolume": 41740907.4,
       "volTrend": "↑",
       "analysis": {
         "signal": "buy",
-        "summary": "Amazon.com Inc五日走勢震盪，累積變動+1.70%。成交量放大。技術信號：買入。",
+        "summary": "Amazon.com Inc五日走勢震盪，累積變動+3.72%。成交量放大。技術信號：買入。",
         "trend": "sideways",
         "volumeSignal": "volume surge",
-        "support": 272.37,
+        "support": 264.07,
         "resistance": 270.09,
-        "generatedAt": "2026-12-26 01:54"
+        "generatedAt": "2026-12-27 01:05"
       }
     },
     {
@@ -505,16 +505,6 @@
       "symbol": "AMD",
       "name": "Advanced Micro Devices Inc",
       "prices": [
-        {
-          "date": "2026-12-25",
-          "dateShort": "12/25",
-          "close": 481.1,
-          "open": 481.1,
-          "high": 481.1,
-          "low": 481.1,
-          "volume": 0,
-          "volumeM": 0.0
-        },
         {
           "date": "2026-12-24",
           "dateShort": "12/24",
@@ -554,21 +544,31 @@
           "low": 494.18,
           "volume": 19969054,
           "volumeM": 19.97
+        },
+        {
+          "date": "2026-12-18",
+          "dateShort": "12/18",
+          "close": 512.84,
+          "open": 502.1,
+          "high": 515.64,
+          "low": 491.23,
+          "volume": 35097368,
+          "volumeM": 35.1
         }
       ],
-      "fiveDayPct": -4.72,
-      "high5": 514.3,
+      "fiveDayPct": -6.19,
+      "high5": 515.64,
       "low5": 463.0,
-      "avgVolume": 13967050.4,
+      "avgVolume": 20986524.0,
       "volTrend": "↑",
       "analysis": {
         "signal": "sell",
-        "summary": "Advanced Micro Devices Inc五日走勢震盪，累積變動-4.72%。成交量放大。技術信號：賣出。",
-        "trend": "sideways",
+        "summary": "Advanced Micro Devices Inc五日走勢上升，累積變動-6.19%。成交量放大。技術信號：賣出。",
+        "trend": "uptrend",
         "volumeSignal": "volume surge",
         "support": 472.26,
-        "resistance": 504.01,
-        "generatedAt": "2026-12-26 01:54"
+        "resistance": 505.33,
+        "generatedAt": "2026-12-27 01:05"
       }
     },
     {
@@ -576,16 +576,6 @@
       "symbol": "AVGO",
       "name": "Broadcom Inc",
       "prices": [
-        {
-          "date": "2026-12-25",
-          "dateShort": "12/25",
-          "close": 398.38,
-          "open": 398.38,
-          "high": 398.38,
-          "low": 398.38,
-          "volume": 0,
-          "volumeM": 0.0
-        },
         {
           "date": "2026-12-24",
           "dateShort": "12/24",
@@ -625,21 +615,31 @@
           "low": 389.83,
           "volume": 28993832,
           "volumeM": 28.99
+        },
+        {
+          "date": "2026-12-18",
+          "dateShort": "12/18",
+          "close": 391.05,
+          "open": 385.59,
+          "high": 395.0,
+          "low": 381.96,
+          "volume": 100374488,
+          "volumeM": 100.37
         }
       ],
-      "fiveDayPct": -0.35,
+      "fiveDayPct": 1.87,
       "high5": 403.0,
       "low5": 378.66,
-      "avgVolume": 16557575.4,
+      "avgVolume": 36632473.0,
       "volTrend": "↑",
       "analysis": {
-        "signal": "hold",
-        "summary": "Broadcom Inc五日走勢震盪，累積變動-0.35%。成交量放大。技術信號：持有。",
+        "signal": "buy",
+        "summary": "Broadcom Inc五日走勢震盪，累積變動+1.87%。成交量放大。技術信號：買入。",
         "trend": "sideways",
         "volumeSignal": "volume surge",
         "support": 386.23,
         "resistance": 394.94,
-        "generatedAt": "2026-12-26 01:54"
+        "generatedAt": "2026-12-27 01:05"
       }
     },
     {
@@ -647,16 +647,6 @@
       "symbol": "NFLX",
       "name": "Netflix Inc",
       "prices": [
-        {
-          "date": "2026-12-25",
-          "dateShort": "12/25",
-          "close": 65.59,
-          "open": 65.59,
-          "high": 65.59,
-          "low": 65.59,
-          "volume": 0,
-          "volumeM": 0.0
-        },
         {
           "date": "2026-12-24",
           "dateShort": "12/24",
@@ -696,23 +686,33 @@
           "low": 61.28,
           "volume": 46017396,
           "volumeM": 46.02
+        },
+        {
+          "date": "2026-12-18",
+          "dateShort": "12/18",
+          "close": 61.53,
+          "open": 60.87,
+          "high": 62.27,
+          "low": 60.4,
+          "volume": 89350673,
+          "volumeM": 89.35
         }
       ],
-      "fiveDayPct": 4.0,
+      "fiveDayPct": 6.6,
       "high5": 65.75,
-      "low5": 61.28,
-      "avgVolume": 27125015.0,
+      "low5": 60.4,
+      "avgVolume": 44995149.6,
       "volTrend": "↑",
       "analysis": {
         "signal": "buy",
-        "summary": "Netflix Inc五日走勢下跌，累積變動+4.00%。成交量放大。技術信號：買入。",
+        "summary": "Netflix Inc五日走勢下跌，累積變動+6.60%。成交量放大。技術信號：買入。",
         "trend": "downtrend",
         "volumeSignal": "volume surge",
-        "support": 62.51,
+        "support": 61.61,
         "resistance": 64.44,
-        "generatedAt": "2026-12-26 01:54"
+        "generatedAt": "2026-12-27 01:05"
       }
     }
   ],
-  "aiSummary": "今日追蹤 10 檔熱門美股，五日整體平均上漲0.72%。表現最佳：Netflix Inc（NFLX）+4.00%，表現最弱：Advanced Micro Devices Inc（AMD）-4.72%。上漲 8 檔，下跌 2 檔。"
+  "aiSummary": "今日追蹤 10 檔熱門美股，五日整體平均上漲1.91%。表現最佳：Netflix Inc（NFLX）+6.60%，表現最弱：Advanced Micro Devices Inc（AMD）-6.19%。上漲 9 檔，下跌 1 檔。"
 }
