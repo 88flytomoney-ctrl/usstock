@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01 02:17:20",
-  "generatedDate": "2027-01-01",
+  "generatedAt": "2027-01-02 02:19:10",
+  "generatedDate": "2027-01-02",
   "stockCount": 10,
   "stocks": [
     {
@@ -15,8 +15,8 @@
           "open": 387.48,
           "high": 393.19,
           "low": 383.6,
-          "volume": 24006021,
-          "volumeM": 24.01
+          "volume": 24273684,
+          "volumeM": 24.27
         },
         {
           "date": "2026-12-30",
@@ -62,7 +62,7 @@
       "fiveDayPct": -0.9,
       "high5": 399.5,
       "low5": 379.78,
-      "avgVolume": 19034133.0,
+      "avgVolume": 19087665.6,
       "volTrend": "↓",
       "analysis": {
         "signal": "hold",
@@ -71,7 +71,7 @@
         "volumeSignal": "stable",
         "support": 387.38,
         "resistance": 391.51,
-        "generatedAt": "2027-01-01 02:17"
+        "generatedAt": "2027-01-02 02:19"
       }
     },
     {
@@ -86,8 +86,8 @@
           "open": 135.45,
           "high": 136.64,
           "low": 133.91,
-          "volume": 139552062,
-          "volumeM": 139.55
+          "volume": 141320351,
+          "volumeM": 141.32
         },
         {
           "date": "2026-12-30",
@@ -133,7 +133,7 @@
       "fiveDayPct": -4.92,
       "high5": 143.5684,
       "low5": 133.91,
-      "avgVolume": 138503242.8,
+      "avgVolume": 138856900.6,
       "volTrend": "↓",
       "analysis": {
         "signal": "sell",
@@ -142,7 +142,7 @@
         "volumeSignal": "stable",
         "support": 136.59,
         "resistance": 140.7,
-        "generatedAt": "2027-01-01 02:17"
+        "generatedAt": "2027-01-02 02:19"
       }
     },
     {
@@ -157,8 +157,8 @@
           "open": 339.94,
           "high": 340.23,
           "low": 335.1,
-          "volume": 26198853,
-          "volumeM": 26.2
+          "volume": 26294549,
+          "volumeM": 26.29
         },
         {
           "date": "2026-12-30",
@@ -204,7 +204,7 @@
       "fiveDayPct": -2.41,
       "high5": 347.99,
       "low5": 335.1,
-      "avgVolume": 22121155.4,
+      "avgVolume": 22140294.6,
       "volTrend": "↓",
       "analysis": {
         "signal": "watch",
@@ -213,7 +213,7 @@
         "volumeSignal": "stable",
         "support": 341.8,
         "resistance": 341.03,
-        "generatedAt": "2027-01-01 02:17"
+        "generatedAt": "2027-01-02 02:19"
       }
     },
     {
@@ -228,8 +228,8 @@
           "open": 461.39,
           "high": 462.6,
           "low": 452.97,
-          "volume": 14269801,
-          "volumeM": 14.27
+          "volume": 14588033,
+          "volumeM": 14.59
         },
         {
           "date": "2026-12-30",
@@ -275,7 +275,7 @@
       "fiveDayPct": -2.0,
       "high5": 467.22,
       "low5": 452.97,
-      "avgVolume": 11911775.0,
+      "avgVolume": 11975421.4,
       "volTrend": "↓",
       "analysis": {
         "signal": "watch",
@@ -284,7 +284,7 @@
         "volumeSignal": "volume decline",
         "support": 462.03,
         "resistance": 457.88,
-        "generatedAt": "2027-01-01 02:17"
+        "generatedAt": "2027-01-02 02:19"
       }
     },
     {
@@ -299,8 +299,8 @@
           "open": 704.09,
           "high": 705.05,
           "low": 693.2501,
-          "volume": 13316760,
-          "volumeM": 13.32
+          "volume": 14062391,
+          "volumeM": 14.06
         },
         {
           "date": "2026-12-30",
@@ -346,7 +346,7 @@
       "fiveDayPct": -4.58,
       "high5": 744.64,
       "low5": 693.2501,
-      "avgVolume": 9353916.8,
+      "avgVolume": 9503043.0,
       "volTrend": "↓",
       "analysis": {
         "signal": "sell",
@@ -355,7 +355,7 @@
         "volumeSignal": "volume decline",
         "support": 707.12,
         "resistance": 729.75,
-        "generatedAt": "2027-01-01 02:17"
+        "generatedAt": "2027-01-02 02:19"
       }
     },
     {
@@ -370,8 +370,8 @@
           "open": 280.5,
           "high": 281.88,
           "low": 277.95,
-          "volume": 20480246,
-          "volumeM": 20.48
+          "volume": 20865805,
+          "volumeM": 20.87
         },
         {
           "date": "2026-12-30",
@@ -417,16 +417,16 @@
       "fiveDayPct": -3.98,
       "high5": 293.52,
       "low5": 277.95,
-      "avgVolume": 19007274.6,
+      "avgVolume": 19084386.4,
       "volTrend": "↓",
       "analysis": {
         "signal": "sell",
-        "summary": "Alphabet Inc (Class A)五日走勢上升，累積變動-3.98%。成交量穩定。技術信號：賣出。",
+        "summary": "Alphabet Inc (Class A)五日走勢上升，累積變動-3.98%。成交量萎縮。技術信號：賣出。",
         "trend": "uptrend",
-        "volumeSignal": "stable",
+        "volumeSignal": "volume decline",
         "support": 283.51,
         "resistance": 287.65,
-        "generatedAt": "2027-01-01 02:17"
+        "generatedAt": "2027-01-02 02:19"
       }
     },
     {
@@ -441,8 +441,8 @@
           "open": 271.655,
           "high": 271.97,
           "low": 267.47,
-          "volume": 24479210,
-          "volumeM": 24.48
+          "volume": 24782224,
+          "volumeM": 24.78
         },
         {
           "date": "2026-12-30",
@@ -488,7 +488,7 @@
       "fiveDayPct": -1.53,
       "high5": 275.6,
       "low5": 267.47,
-      "avgVolume": 20762845.6,
+      "avgVolume": 20823448.4,
       "volTrend": "↓",
       "analysis": {
         "signal": "watch",
@@ -497,7 +497,7 @@
         "volumeSignal": "stable",
         "support": 272.82,
         "resistance": 270.09,
-        "generatedAt": "2027-01-01 02:17"
+        "generatedAt": "2027-01-02 02:19"
       }
     },
     {
@@ -512,8 +512,8 @@
           "open": 469.51,
           "high": 473.77,
           "low": 459.07,
-          "volume": 15705890,
-          "volumeM": 15.71
+          "volume": 15787155,
+          "volumeM": 15.79
         },
         {
           "date": "2026-12-30",
@@ -559,7 +559,7 @@
       "fiveDayPct": -3.06,
       "high5": 492.1695,
       "low5": 459.07,
-      "avgVolume": 12721286.4,
+      "avgVolume": 12737539.4,
       "volTrend": "↓",
       "analysis": {
         "signal": "sell",
@@ -568,7 +568,7 @@
         "volumeSignal": "stable",
         "support": 468.25,
         "resistance": 482.33,
-        "generatedAt": "2027-01-01 02:17"
+        "generatedAt": "2027-01-02 02:19"
       }
     },
     {
@@ -583,8 +583,8 @@
           "open": 390.652,
           "high": 391.845,
           "low": 385.25,
-          "volume": 14119868,
-          "volumeM": 14.12
+          "volume": 14173717,
+          "volumeM": 14.17
         },
         {
           "date": "2026-12-30",
@@ -630,7 +630,7 @@
       "fiveDayPct": -2.89,
       "high5": 405.65,
       "low5": 385.25,
-      "avgVolume": 13901657.0,
+      "avgVolume": 13912426.8,
       "volTrend": "↓",
       "analysis": {
         "signal": "watch",
@@ -639,7 +639,7 @@
         "volumeSignal": "stable",
         "support": 392.95,
         "resistance": 397.54,
-        "generatedAt": "2027-01-01 02:17"
+        "generatedAt": "2027-01-02 02:19"
       }
     },
     {
@@ -654,8 +654,8 @@
           "open": 62.075,
           "high": 62.41,
           "low": 61.4701,
-          "volume": 27039488,
-          "volumeM": 27.04
+          "volume": 27226457,
+          "volumeM": 27.23
         },
         {
           "date": "2026-12-30",
@@ -701,7 +701,7 @@
       "fiveDayPct": -4.96,
       "high5": 65.75,
       "low5": 61.4701,
-      "avgVolume": 26651593.0,
+      "avgVolume": 26688986.8,
       "volTrend": "↓",
       "analysis": {
         "signal": "sell",
@@ -710,7 +710,7 @@
         "volumeSignal": "stable",
         "support": 62.7,
         "resistance": 64.44,
-        "generatedAt": "2027-01-01 02:17"
+        "generatedAt": "2027-01-02 02:19"
       }
     }
   ],
